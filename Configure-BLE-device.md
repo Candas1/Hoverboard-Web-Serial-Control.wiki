@@ -6,7 +6,7 @@ Connect your FTDI to the BLE device:
 * GND  -> GND
 
 ## Configuration
-* Use the tool in with Serial API and connect to your ftdi by selecting the right COM port and the default baud rate (9600)
+* Use the tool with Serial API and connect to your ftdi by selecting the right COM port and the default baud rate (9600)
 * Use AT+BAUD command to set the baud rate as per the hoverboard configuration ( e.g. AT+BAUD6 for 38400 bauds,AT+BAUD8 for 115200)
 * Use CR and LF at end of line
 
