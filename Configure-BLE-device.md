@@ -12,8 +12,8 @@ Connect your FTDI to the BLE device:
 
 Next time you configure your BLE device, you should connect with the new baud rate.
 
-The BLE device needs to expose Service FFE0 and Characteristic FFE1.
-You can check with following commands:<BR>
+The BLE device needs to expose Service FFE0 and Characteristic FFE1.<BR>
+You can check this with following commands:<BR>
 ```
 AT+UUID
 +UUID=FFE0
